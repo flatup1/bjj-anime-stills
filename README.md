@@ -2,7 +2,16 @@
 
 MY PASSPORTにある柔術・寝技の写真や動画を探した、このチャットの作業を保存するリポジトリです。最初の制作対象は、写真・画像を元にしたアニメ調の静止画です。
 
-GitHub（非公開）：https://github.com/flatup1/bjj-anime-stills
+GitHub（公開）：https://github.com/flatup1/bjj-anime-stills
+
+## 他のAIから読む入口
+
+- [READMEの本文](https://raw.githubusercontent.com/flatup1/bjj-anime-stills/main/README.md)
+- [素材台帳（JSON）](https://raw.githubusercontent.com/flatup1/bjj-anime-stills/main/catalog/media.json)
+- [静止画11枚の制作候補（JSON）](https://raw.githubusercontent.com/flatup1/bjj-anime-stills/main/batches/001-anime-stills.json)
+- [作業記録](https://raw.githubusercontent.com/flatup1/bjj-anime-stills/main/docs/SESSION.md)
+
+プレビュー画像も公開しています。素材IDを2桁にした `01.jpg`〜`25.jpg` が `outputs/寝技の素材一覧/プレビュー/` にあります。大きな元動画・元写真は外付けドライブへの参照なので、GitHubから原本は取得できません。画像生成は未実行です。
 
 ## 現在の状態
 
