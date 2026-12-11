@@ -1,0 +1,10 @@
+/work/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.env
+.env.*
+!.env.example
+/outputs/anime-batches/

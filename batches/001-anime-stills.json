@@ -1,0 +1,77 @@
+{
+  "batch_id": "001",
+  "purpose": "写真・画像をベースにアニメ調の静止画を量産する",
+  "status": "planned",
+  "style": null,
+  "aspect_ratio": null,
+  "variants_per_source": null,
+  "output_directory": "outputs/anime-batches/001",
+  "items": [
+    {
+      "source_id": 13,
+      "title": "足を絡める寝技の写真",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 14,
+      "title": "道着で並んだクラス写真",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 15,
+      "title": "座って組む練習の写真",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 16,
+      "title": "Img6171・4秒",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 17,
+      "title": "Img6171・7秒",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 18,
+      "title": "IMG2340・16秒",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 19,
+      "title": "IMG2340・69秒",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 20,
+      "title": "IMG2344・113秒",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 21,
+      "title": "IMG2344・126秒",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 22,
+      "title": "Img5809・8秒",
+      "status": "queued",
+      "output_paths": []
+    },
+    {
+      "source_id": 23,
+      "title": "Img5809・10秒",
+      "status": "queued",
+      "output_paths": []
+    }
+  ]
+}
